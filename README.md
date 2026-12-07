@@ -9,21 +9,33 @@ Official Java client for the [SMSVAR](https://smsvar.com) SMS verification API. 
 
 ## Install
 
+[JitPack](https://jitpack.io/#smsvar/smsvar-java) builds the package straight from this repository.
+
 Maven:
 
 ```xml
+<repositories>
+    <repository>
+        <id>jitpack.io</id>
+        <url>https://jitpack.io</url>
+    </repository>
+</repositories>
+
 <dependency>
-    <groupId>com.smsvar</groupId>
+    <groupId>com.github.smsvar</groupId>
     <artifactId>smsvar-java</artifactId>
-    <version>1.0.0</version>
+    <version>v1.0.0</version>
 </dependency>
 ```
 
 Gradle:
 
 ```kotlin
-implementation("com.smsvar:smsvar-java:1.0.0")
+repositories { maven("https://jitpack.io") }
+dependencies { implementation("com.github.smsvar:smsvar-java:v1.0.0") }
 ```
+
+The client has no dependencies, so you can also copy `src/main/java/com/smsvar` into your project.
 
 ## Quick start
 
